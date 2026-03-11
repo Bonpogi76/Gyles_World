@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  background-color: #222; /* Dark outside the game */
+  overflow: hidden;
+}
+
+canvas {
+  display: block;
+  /* Do not use background-color here, let the world.js draw the grass */
+}
+
+#battle-screen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+  text-align: center;
+}
+
+.hidden {
+  display: none !important;
+}

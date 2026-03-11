@@ -1,0 +1,9 @@
+// --- LOAD ASSETS ---
+const playerImg = new Image();
+playerImg.src = 'Soldier.png'; 
+
+// Load Slot Switch Sound
+const switchSound = new Audio('switch.mp3'); // Make sure you have this file!
+switchSound.volume = 0.2; // Keep it subtle
+
+const player = new Player(playerImg, switchSound); // Pass it to the Player
